@@ -26,3 +26,4 @@ An interactive quiz application where users can test their knowledge by answerin
 ---
 
 **A small project to practice JavaScript, DOM manipulation, and interactive web development.**
+
