@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Trivia Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Welcome Screen -->
+    <section class="welcome-screen" id="welcome-screen">
+        <nav class="welcome-nav">
+            <h2>QuizTime<span>.</span></h2>
+            <p>Test your knowledge</p>
+        </nav>
+        <div class="welcome-content">
+            <div class="welcome-text">
+                <span class="welcome-tag">✦ READY TO PLAY?</span>
+                <h1>
+                    Challenge Your
+                    <span>Knowledge.</span>
+                </h1>
+                <p>
+                    Think fast, choose wisely and see how much
+                    you know. Take the challenge and test yourself!
+                </p>
+
+                <div class="quiz-info">
+                    <div>
+                        <strong>10</strong>
+                        <small>Questions</small>
+                    </div>
+                    <div>
+                        <strong>10s</strong>
+                        <small>Per question</small>
+                    </div>
+                    <div>
+                        <strong>04</strong>
+                        <small>Answer choices</small>
+                    </div>
+                </div>
+                <button id="start-button">
+                    Start Quiz →
+                </button>
+            </div>
+
+            <div class="welcome-preview">
+                <div class="preview-top">
+                    <span>YOUR CHALLENGE</span>
+                    <span>01 / 05</span>
+                </div>
+                <div class="preview-icon">?</div>
+                <h2>Are you ready to test your knowledge?</h2>
+                <div class="preview-option">A. Let's do it!</div>
+                <div class="preview-option">B. I'm ready!</div>
+                <div class="preview-option">C. Bring it on!</div>
+                <div class="preview-option">D. Let's begin!</div>
+                <div class="preview-bottom">
+                    <span>✦ THINK SMART</span>
+                    <span>PLAY & LEARN</span>
+                </div>
+            </div>
+        </div>
+        <p class="welcome-footer">
+            MINI TRIVIA QUIZ · CHALLENGE YOURSELF
+        </p>
+    </section>
+
+    <!-- Quiz Screen -->
+    <main class="app">
+        <div class="header-box">
+            <div class="timer-box">
+                <span>Time left</span>
+                <div class="timer">10</div>
+            </div>
+            <p id="question-number">Q.1 of 10</p>
+        </div>
+        <div class="timer-progress">
+            <div class="time-bar" id="time-bar"></div>
+        </div>
+        <h1 id="question">Simple Quiz</h1>
+        <div id="answer-buttons"></div>
+        <div class="quiz-footer">
+            <button id="next-button" disabled>Next →</button>
+        </div>
+    </main>
+
+    <!-- Result Screen -->
+    <section class="result-box" id="result-box">
+        <div class="result-icon">🏆</div>
+        <p class="result-tag">QUIZ COMPLETED</p>
+        <h2>Quiz Completed!</h2>
+        <p class="result-message" id="result-message">
+            You've completed the challenge!
+        </p>
+        <div class="score-card">
+            <p>Your Final Score</p>
+            <h1 id="final-score">0/10</h1>
+        </div>
+        <p class="result-footer">
+            Keep learning. Keep improving!
+        </p>
+        <button id="restart-button">
+            Play Again ↻
+        </button>
+
+    </section>
+    <script src="script.js"></script>
+</body>
+</html>
